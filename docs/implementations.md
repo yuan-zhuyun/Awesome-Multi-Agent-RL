@@ -6,6 +6,7 @@
 
 | 论文 | 仓库 | 版本 | 实现说明 |
 | --- | --- | --- | --- |
+| [MADDPG](https://arxiv.org/abs/1706.02275) | [openai/maddpg](https://github.com/openai/maddpg) | [3ceefa0ada](https://github.com/openai/maddpg/tree/3ceefa0ada3ff31d633dd0bde8ff95213ce99be3) | OpenAI已归档此实现。主仓库提供MPE训练与集中式critic，代码经重构，结果可能与原论文不同。策略集合与策略估计的原始实现由作者在README中另列。 |
 | [MAPPO / IPPO](https://arxiv.org/abs/2103.01955) | [marlbenchmark/on-policy](https://github.com/marlbenchmark/on-policy) | [de66d7a4b2](https://github.com/marlbenchmark/on-policy/tree/de66d7a4b23fac2513f56f96f73b3f5cb96695ac) | — |
 | [ROTATE](https://arxiv.org/abs/2505.23686) | [carolinewang01/rotate](https://github.com/carolinewang01/rotate) | [e3635a10b1](https://github.com/carolinewang01/rotate/tree/e3635a10b1257e2ba76bd65d6c612d7c81e853ca) | — |
 | [Independent CRL](https://arxiv.org/abs/2509.10656) | [Chirayu-N/gc-marl](https://github.com/Chirayu-N/gc-marl) | [9bbeea9a2b](https://github.com/Chirayu-N/gc-marl/tree/9bbeea9a2b501b29e1518f11f0573c5a14099023) | — |

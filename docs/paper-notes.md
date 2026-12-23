@@ -34,7 +34,9 @@ Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments
 
 **作者：** Ryan Lowe；Yi Wu；Aviv Tamar；Jean Harb；Pieter Abbeel；Igor Mordatch
 
-**论文：** [NeurIPS 2017](https://proceedings.neurips.cc/paper/2017/hash/68a9750337a418a86fe06c1991a1d64c-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2017/file/68a9750337a418a86fe06c1991a1d64c-Paper.pdf)
+**论文：** [NeurIPS 2017](https://proceedings.neurips.cc/paper/2017/hash/68a9750337a418a86fe06c1991a1d64c-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2017/file/68a9750337a418a86fe06c1991a1d64c-Paper.pdf) · [Code](https://github.com/openai/maddpg)
+
+**实现说明：** OpenAI已归档此实现。主仓库提供MPE训练与集中式critic，代码经重构，结果可能与原论文不同。策略集合与策略估计的原始实现由作者在README中另列。
 
 **方法：** 每体独立中央Q接收联合动作/状态信息，局部确定性actor由对自身动作的Q梯度更新；回放、目标网络；可拟合其他体策略，另每episode抽取一个子策略形成ensemble。
 

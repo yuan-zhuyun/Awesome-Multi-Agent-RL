@@ -18,6 +18,8 @@
 
 专题更新标注资源修订日期；研究条目分别说明日期口径与正式出处。
 
+- **2026-12-23 · 作者代码更新。** 补充[MADDPG官方实现](https://github.com/openai/maddpg)、固定版本和MPE训练入口，注明归档状态与重构后的复现限制。
+
 - **2026-12-09 · 配置与预算专题更新。** [四项实现对照](docs/experiment-configs.md)梳理HILA参数覆盖、MAE角色批量重写、MoSDOT诊断预算，以及ALEM环境转移与主体样本计数。
 
 - **2026-12-09 · 作者实现导航更新。** [源码导航](docs/code-map.md)连接论文与固定版本入口：HILA的协作动作、离线回报及GRPO/SFT，ALEM的游戏规则、语言封装与策略训练评价。
@@ -264,7 +266,7 @@
 - **[2025-06][FIM] Focusing Influence Mechanism for Multi-Agent Reinforcement Learning** [NeurIPS 2026] [Paper](https://neurips.cc/virtual/2026/poster/155238) · [PDF](https://arxiv.org/pdf/2506.19417)
   把模型反事实影响的持续性和低变化状态维度结合，改善稀疏团队奖励下共同作用的探索。
 
-- **[2017-06][MADDPG] Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments** [NeurIPS 2017] [Paper](https://proceedings.neurips.cc/paper/2017/hash/68a9750337a418a86fe06c1991a1d64c-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2017/file/68a9750337a418a86fe06c1991a1d64c-Paper.pdf)
+- **[2017-06][MADDPG] Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments** [NeurIPS 2017] [Paper](https://proceedings.neurips.cc/paper/2017/hash/68a9750337a418a86fe06c1991a1d64c-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2017/file/68a9750337a418a86fe06c1991a1d64c-Paper.pdf) · [Code](https://github.com/openai/maddpg)
   将其他智能体动作纳入训练critic，并以策略集合缓解对单一伙伴或对手的过拟合。
 
 - **[2017-06][VDN] Value-Decomposition Networks For Cooperative Multi-Agent Learning** [arXiv · 经典基础] [Paper](https://arxiv.org/abs/1706.05296) · [PDF](https://arxiv.org/pdf/1706.05296)
