@@ -224,6 +224,7 @@
 
 [作者实现](docs/implementations.md) · [实现导航](docs/code-map.md) · [实验配置与预算](docs/experiment-configs.md)
 
+
 ## Papers
 
 年月区分首次预印本与会议时间；同一研究的版本与发表信息合并列出。详细实验条件、负例与适用范围见[论文详解](docs/paper-notes.md)。
@@ -234,7 +235,7 @@
   把可控子团队协作与不可控队友适配拆开，比较公理启发的价值塑形和时间差分设计。
 
 - **[2026-11][Networked Average-Reward AC] Finite-Sample Convergence in Networked Average Reward MARL: Decentralization Pitfalls and Entropy Remedies** [NeurIPS 2026] [Paper](https://neurips.cc/virtual/2026/poster/149372) · [PDF](https://arxiv.org/pdf/2611.04072)
-  区分梯度驻点、单边稳定与全局最优，分析邻域截断、表示容量和熵强度的共同限制。
+  区分梯度驻点、单边稳定与全局最优，分析邻域截断、表示容量和熵强度的共同限制
 
 - **[2026-11][GWPO] Cooperative Multi-Agent Reinforcement Learning with Submodular Trajectory Rewards** [arXiv] [Paper](https://arxiv.org/abs/2611.04774) · [PDF](https://arxiv.org/pdf/2611.04774)
   把跨时间的次模轨迹收益转为有限记忆的边际奖励规划，量化记忆带来的近似与计算代价。
