@@ -1,0 +1,250 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>时间索引 · Awesome MARL</title><link rel="stylesheet" href="style.css"><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><nav><a href="awesome.html">论文目录</a> · <a href="research-map.html">研究导读</a> · <a href="comparisons.html">方法对照</a> · <a href="benchmarks.html">数据与指标</a> · <a href="development.html">发展脉络</a> · <a href="timeline.html">时间索引</a> · <a href="implementation.html">代码资源</a></nav><span id="按时间阅读"></span><h1>按时间阅读</h1><div class="table-scroll"><table><thead><tr><th>年月</th><th>方法</th><th>出处</th><th>主要增量</th></tr></thead><tbody><tr><td>2017-05</td><td><a href="awesome.html#coma">COMA</a></td><td><a href="https://ojs.aaai.org/index.php/AAAI/article/view/11794">AAAI 2018</a></td><td>对自身动作求策略加权反事实基线，以中央Q训练局部策略，不需额外反事实环境回放。</td></tr><tr><td>2017-06</td><td><a href="awesome.html#maddpg">MADDPG</a></td><td><a href="https://proceedings.neurips.cc/paper/2017/hash/68a9750337a418a86fe06c1991a1d64c-Abstract.html">NeurIPS 2017</a></td><td>将其他智能体动作纳入训练critic，并以策略集合缓解对单一伙伴或对手的过拟合。</td></tr><tr><td>2017-06</td><td><a href="awesome.html#vdn">VDN</a></td><td><a href="https://arxiv.org/abs/1706.05296">arXiv · 经典基础</a></td><td>用共享团队奖励端到端学习局部效用之和，使局部贪心选择对应加性联合Q的贪心选择。</td></tr><tr><td>2018-07</td><td><a href="awesome.html#qmix">QMIX</a></td><td><a href="https://proceedings.mlr.press/v80/rashid18a.html">ICML 2018</a></td><td>以单调混合网络连接个体动作效用和联合价值，使集中训练后的贪心动作可分散选择。</td></tr><tr><td>2021-03</td><td><a href="awesome.html#mappo">MAPPO / IPPO</a></td><td><a href="https://proceedings.neurips.cc/paper/2022/hash/9c1535a02f0ce079433344e14d910597-Abstract-Datasets_and_Benchmarks.html">NeurIPS 2022 · Datasets and Benchmarks</a></td><td>用充分调优的PPO建立合作MARL强基线，并分析训练配置对比较结论的影响。</td></tr><tr><td>2025-05</td><td><a href="awesome.html#n150582">ROTATE</a></td><td><a href="https://neurips.cc/virtual/2026/poster/150582">NeurIPS 2026</a></td><td>生成既暴露ego弱点又保持合作能力的伙伴，以逐状态regret减少无条件合作或报复性约定。</td></tr><tr><td>2025-06</td><td><a href="awesome.html#n155238">FIM</a></td><td><a href="https://neurips.cc/virtual/2026/poster/155238">NeurIPS 2026</a></td><td>把模型反事实影响的持续性和低变化状态维度结合，改善稀疏团队奖励下共同作用的探索。</td></tr><tr><td>2025-09</td><td><a href="awesome.html#n148922">Independent CRL</a></td><td><a href="https://neurips.cc/virtual/2026/poster/148922">NeurIPS 2026</a></td><td>利用单体观测动作与未来共同目标的对比学习，从失败轨迹中学习稀疏奖励协作。</td></tr><tr><td>2026-02</td><td><a href="awesome.html#n149477">H-MARFE</a></td><td><a href="https://neurips.cc/virtual/2026/poster/149477">NeurIPS 2026</a></td><td>刻画并行无奖励探索的阶段数与采样代理数量权衡，避免把采样副本误当相互作用团队成员。</td></tr><tr><td>2026-02</td><td><a href="awesome.html#n151685">SRPO</a></td><td><a href="https://neurips.cc/virtual/2026/poster/151685">NeurIPS 2026</a></td><td>在搭便车与伙伴变化下引入战略风险厌恶，区分共同收益改善和个人成本增加。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10008896">POW-QMIX</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10008896">ICLR 2026</a></td><td>用潜在最优动作识别器调节值分解训练权重，区分条件理论与实际迭代效果。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10009567">SocialJax</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10009567">ICLR 2026</a></td><td>用GPU并行社会困境环境，分别量化总回报与清理、赠予、公共资源保留等合作行为。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10011289">SPIRAL</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10011289">ICLR 2026</a></td><td>以同一模型扮演零和语言游戏两方，按游戏和角色维护回报基线，观察推理迁移及思考坍缩。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10008076">f-MORNA-VI</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10008076">ICLR 2026</a></td><td>研究仅靠名义环境在线交互学习鲁棒均衡的难度，明确支持集偏移与联合动作维数代价。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10010282">Stronger-MAS / AT-GRPO</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10010282">ICLR 2026</a></td><td>相同角色、轮次与上下文内形成候选组，比较共享参数与按角色分离训练。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10010522">MARSHAL</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10010522">ICLR 2026</a></td><td>以角色内的turn-level reward-to-go替代整局统一优势，比较竞争与合作游戏训练的迁移。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10011753">MAC-Flow</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10011753">ICLR 2026</a></td><td>先学习联合行为flow，再蒸馏局部单步策略，量化相关性表达与执行速度的取舍。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10009300">S²Q</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10009300">ICLR 2026</a></td><td>保留多个高价值次优联合动作，降低最优动作迁移时的信息丢失；训练通信与部署通信分开。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10010923">STAIRS-Former</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10010923">ICLR 2026</a></td><td>将递归空间注意力、双时间尺度记忆与实体丢弃结合，用于离线多任务团队规模迁移。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#i10010539">BATPAL</a></td><td><a href="https://iclr.cc/virtual/2026/poster/10010539">ICLR 2026</a></td><td>按相对参考策略的攻击严重度划分对手，联合学习类型信念和防御策略，覆盖非最坏情形攻击。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#n150611">COSAC</a></td><td><a href="https://neurips.cc/virtual/2026/poster/150611">NeurIPS 2026</a></td><td>以顺序条件优势拆分直接贡献和对下游响应的影响，用批内奖励拟合替代额外环境反事实回放。</td></tr><tr><td>2026-04</td><td><a href="awesome.html#arxiv-2604.23308">CODA</a></td><td><a href="https://arxiv.org/abs/2604.23308">arXiv</a></td><td>将联合轨迹增广随当前策略变化，明确策略倾斜分布并非真实on-policy数据。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#arxiv-2605.01457">CoFlow</a></td><td><a href="https://arxiv.org/abs/2605.01457">arXiv</a></td><td>以联合速度注意力保留代理耦合，用有限差分一致性训练减少生成步数，并分开集中与分散执行。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#n148870">MARS</a></td><td><a href="https://neurips.cc/virtual/2026/poster/148870">NeurIPS 2026</a></td><td>以r+1/r−2对称概率比惩罚替代裁剪，在小概率比附近保留屏障梯度。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#n148746">MA VIC</a></td><td><a href="https://neurips.cc/virtual/2026/poster/148746">NeurIPS 2026</a></td><td>在指令中断宏动作时取消新语境bootstrap并恢复旧指令续接价值，减少跨指令目标干扰。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#arxiv-2605.14212">MetaAgent-X</a></td><td><a href="https://arxiv.org/abs/2605.14212">arXiv</a></td><td>同时训练系统设计者与执行者，分层重复执行估计设计收益，检查角色共享与交替更新的作用。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#arxiv-2605.30461">StateAug-Consensus</a></td><td><a href="https://arxiv.org/abs/2605.30461">arXiv</a></td><td>在独立动力学条件下分别训练乘子条件策略，执行时用邻居间标量乘子共识协调全局平均资源约束。</td></tr><tr><td>2026-05</td><td><a href="awesome.html#n151588">MIX</a></td><td><a href="https://neurips.cc/virtual/2026/poster/151588">NeurIPS 2026</a></td><td>分别编码对手动作、观测、未来状态与自身未来回报，再由策略训练的逐特征软门控选择意图信息。</td></tr><tr><td>2026-06</td><td><a href="awesome.html#arxiv-2606.20701">BARD-MARL</a></td><td><a href="https://arxiv.org/abs/2606.20701">arXiv</a></td><td>把行为策略图异常与通信mask的贝叶斯统计结合，区分诊断异常成员与切断通信后的控制效果。</td></tr><tr><td>2026-06</td><td><a href="awesome.html#arxiv-2606.20962">HetNet / MAH-PPO</a></td><td><a href="https://arxiv.org/abs/2606.20962">arXiv</a></td><td>用异质图、类型策略与二值消息连接感知型和执行型机器人，分别测带宽、规模迁移和信道噪声。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#arxiv-2606.25389">COMAD</a></td><td><a href="https://proceedings.mlr.press/v306/xiao26v.html">ICML 2026</a></td><td>区分技能库扩展与真正可复用性，用任务头隔离和状态密度门控处理连续离线协作。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-pan26p">AdvEvo-MARL</a></td><td><a href="https://proceedings.mlr.press/v306/pan26p.html">ICML 2026</a></td><td>联合训练不同骨干的攻击者与任务防守者，把最终输出安全和中间传播分开评估。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#acc-marl">ACC-MARL</a></td><td><a href="https://proceedings.mlr.press/v306/yalcinkaya26a.html">ICML 2026</a></td><td>把可推进的DFA任务编码为策略条件，研究未见任务结构和智能体任务指派。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-jing26d">ICRL4AHT</a></td><td><a href="https://proceedings.mlr.press/v306/jing26d.html">ICML 2026</a></td><td>将未见伙伴与未见布局拆成两条轨道，检验更多历史能否真正产生局内适应。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-zheng26d">PANDA</a></td><td><a href="https://proceedings.mlr.press/v306/zheng26d.html">ICML 2026</a></td><td>将下层零和博弈均衡约束转为NI惩罚，显式列出驻点精度和样本成本。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-jiang26ba">BHEA / BHEA-AT</a></td><td><a href="https://proceedings.mlr.press/v306/jiang26ba.html">ICML 2026</a></td><td>把攻击时机、受害成员及替换动作分层学习，并以历史攻击器池交替训练稳健团队。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#self-redteam">SELF-REDTEAM</a></td><td><a href="https://proceedings.mlr.press/v306/liu26bn.html">ICML 2026</a></td><td>共享语言模型在线轮换攻防角色，同时控制不当回答与良性请求过拒。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-wang26ag">CooT</a></td><td><a href="https://proceedings.mlr.press/v306/wang26ag.html">ICML 2026</a></td><td>把历史交互映射为伙伴特定响应，检验跨回合上下文而非在线梯度更新。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#decor">DECOR</a></td><td><a href="https://proceedings.mlr.press/v306/chen26gp.html">ICML 2026</a></td><td>共享模型按规划、过滤、回答三个角色训练，用团队结果和角色反馈分配奖励。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-gao26ak">Way-SE / Way-SE-2S</a></td><td><a href="https://proceedings.mlr.press/v306/gao26ak.html">ICML 2026</a></td><td>以局部时钟和隐式碰撞协调匹配探索，分开处理只到达和双边进出。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-yuan26m">D²TR</a></td><td><a href="https://proceedings.mlr.press/v306/yuan26m.html">ICML 2026</a></td><td>将任务目标与跨任务角色分开编码，离线蒸馏全局任务信息以支持局部上下文适应。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-kock26a">Competitive Newsvendor PPO</a></td><td><a href="https://proceedings.mlr.press/v306/kock26a.html">ICML 2026</a></td><td>用单方偏离收益核对独立RL的均衡行为，区分博弈单调性和PPO收敛证据。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-li26jv">OMAD</a></td><td><a href="https://proceedings.mlr.press/v306/li26jv.html">ICML 2026</a></td><td>把去中心化扩散策略引入在线off-policy MARL，以熵下界和联合分布critic协同更新。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-roch26b">Average-Reward Robust MGs</a></td><td><a href="https://proceedings.mlr.press/v306/roch26b.html">ICML 2026</a></td><td>区分鲁棒平均回报博弈的均衡存在性、Nash迭代收敛与平滑TD驻点。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-fu26k">HPS</a></td><td><a href="https://proceedings.mlr.press/v306/fu26k.html">ICML 2026</a></td><td>将共享权重方向与成员特定缩放分离，直接检验梯度冲突发生在方向还是幅度。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-bui26b">HiMAP-Travel</a></td><td><a href="https://proceedings.mlr.press/v306/bui26b.html">ICML 2026</a></td><td>共享角色策略与事务式全局状态结合，分开处理并行资源冲突与行程可行性。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-rafieioskouei26a">HyPOLE</a></td><td><a href="https://proceedings.mlr.press/v306/rafieioskouei26a.html">ICML 2026</a></td><td>用跨轨迹时序规范表达成员依赖，Skolem化后将规范鲁棒度作为MARL训练反馈。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#lmac">LMAC</a></td><td><a href="https://proceedings.mlr.press/v306/bae26c.html">ICML 2026</a></td><td>离线用状态重建反馈改写通信代码，再以可靠性预测和状态重建训练通信表示。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-xue26e">DMAWM</a></td><td><a href="https://proceedings.mlr.press/v306/xue26e.html">ICML 2026</a></td><td>以局部agent模块和共享环境模型学习潜空间策略，控制想象与分散执行之间的信息错配。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-mguni26a">MARTA</a></td><td><a href="https://proceedings.mlr.press/v306/mguni26a.html">ICML 2026</a></td><td>学习故障发生时机及受影响主体，以可控故障压力训练协作容错。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#acl-2026.acl-long.1828">MARCH</a></td><td><a href="https://aclanthology.org/2026.acl-long.1828/">ACL 2026</a></td><td>让盲检者只看证据回答原子问题，以共享策略同时训练生成与核查。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-yang26dh">MARS-SQL</a></td><td><a href="https://proceedings.mlr.press/v306/yang26dh.html">ICML 2026</a></td><td>把Schema定位、交互式SQL生成与候选验证分开训练，并单列多代理的推理成本。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#acl-2026.acl-long.1538">MARS²</a></td><td><a href="https://aclanthology.org/2026.acl-long.1538/">ACL 2026</a></td><td>将多策略训练嵌入共享代码搜索树，区分节点奖励、训练采样和部署搜索预算。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#meal">MEAL</a></td><td><a href="https://proceedings.mlr.press/v306/tomilin26a.html">ICML 2026</a></td><td>把布局变化与合作伙伴变化放入持续学习序列，同时测遗忘、迁移和协作分工。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-arora26b">Epoch Optimistic MLE for POMGs</a></td><td><a href="https://proceedings.mlr.press/v306/arora26b.html">ICML 2026</a></td><td>把对手随策略响应的部分可观测博弈写成policy regret，并显式计入切换预热成本。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#acl-2026.acl-long.112">Mixture-of-Minds</a></td><td><a href="https://aclanthology.org/2026.acl-long.112/">ACL 2026</a></td><td>将表格规划、代码与回答分角色训练，分开报告工作流增量与额外搜索增量。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#submodular-reward">Submodular MARL</a></td><td><a href="https://proceedings.mlr.press/v306/chen26dk.html">ICML 2026</a></td><td>以单调次模团队奖励和独立动力学，换取按智能体贪心规划的近似与学习保证。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-viano26a">Linear MAIL / DQN-Explore-BC</a></td><td><a href="https://proceedings.mlr.press/v306/viano26a.html">ICML 2026</a></td><td>将模仿均衡的覆盖条件移到特征空间，并用交互式专家查询缓解离线覆盖不足。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#omsd">OMSD</a></td><td><a href="https://proceedings.mlr.press/v306/qiao26d.html">ICML 2026</a></td><td>用前缀动作条件分解行为分布的score，在训练中协调局部策略的更新方向。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#offline-kl-games">ROSE / SOS-MD</a></td><td><a href="https://proceedings.mlr.press/v306/chen26gk.html">ICML 2026</a></td><td>用参考策略KL正则分析离线零和博弈，分离统计误差和近似均衡求解误差。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-zhang26ei">Risk-Averse AC</a></td><td><a href="https://proceedings.mlr.press/v306/zhang26ei.html">ICML 2026</a></td><td>通过风险厌恶与有界理性正则改变均衡目标，以快actor/慢critic迭代学习风险厌恶量化响应均衡。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-wibault26a">RSPG / MFAX</a></td><td><a href="https://proceedings.mlr.press/v306/wibault26a.html">ICML 2026</a></td><td>利用已知个体动力学降低均值场梯度方差，用共享公共历史处理部分可观测性。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-yao26i">GTR</a></td><td><a href="https://proceedings.mlr.press/v306/yao26i.html">ICML 2026</a></td><td>以离散角色与连续角色变化组织实体表示，将跨任务迁移与原任务表现分开评价。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-gao26c">Salus</a></td><td><a href="https://proceedings.mlr.press/v306/gao26c.html">ICML 2026</a></td><td>区分诊断推理与停止决策，以角色奖励训练共享模型，考察提前终止与证据不足。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-li26b">DiCoDe</a></td><td><a href="https://proceedings.mlr.press/v306/li26b.html">ICML 2026</a></td><td>联合设计环境与策略，以投影扩散生成可行环境，并将策略critic蒸馏为环境回报引导。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-jiang26u">Resilient Service MARL</a></td><td><a href="https://proceedings.mlr.press/v306/jiang26u.html">ICML 2026</a></td><td>将抗恶意参数聚合与保证队列稳定的共同随机策略切换分开设计，处理带任务–服务器亲和性的服务系统。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#sops">SOPS</a></td><td><a href="https://proceedings.mlr.press/v306/deng26n.html">ICML 2026</a></td><td>在指数稀疏骨架上学习时变通信边，将拓扑候选数限制到O(N log N)。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-he26u">Strat-Reasoner</a></td><td><a href="https://proceedings.mlr.press/v306/he26u.html">ICML 2026</a></td><td>用对手推理对齐和角色内回报优势训练战略推理，保留先后手与固定对手边界。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-lee26az">TABX</a></td><td><a href="https://proceedings.mlr.press/v306/lee26az.html">ICML 2026</a></td><td>以可参数化战斗模拟器隔离部分可观测性、稀疏探索和环境迁移，检验中央critic何时有用。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-peng26f">TACTIC</a></td><td><a href="https://proceedings.mlr.press/v306/peng26f.html">ICML 2026</a></td><td>以轨迹类别调节稀疏协调图，区分任务语义编码、边筛选和真正执行策略。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-xie26o">TeamTR</a></td><td><a href="https://proceedings.mlr.press/v306/xie26o.html">ICML 2026</a></td><td>按中间团队重新采样并约束单角色更新，区分可证明下界与日志中的训练诊断代理。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-lupu26a">Decrypto</a></td><td><a href="https://proceedings.mlr.press/v306/lupu26a.html">ICML 2026</a></td><td>以编码者、解码者和拦截者的开放词义游戏测量协作、竞争与伙伴信念建模。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-overman26b">Oversight Game</a></td><td><a href="https://proceedings.mlr.press/v306/overman26b.html">ICML 2026</a></td><td>把请求与监督建成双策略博弈，以明确的结构假设分析自主性和监督负担。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#dspic">Dspic</a></td><td><a href="https://proceedings.mlr.press/v306/li26it.html">ICML 2026</a></td><td>用角色条件投影缓解共享策略的干扰，再以扩散最大熵策略提升表达力。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-ruhdorfer26a">UPD / JUPD</a></td><td><a href="https://proceedings.mlr.press/v306/ruhdorfer26a.html">ICML 2026</a></td><td>在线混合ego与有持续动作偏好的随机策略，按回报变异挑选伙伴，并可联合挑选环境关卡。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#icml-abbadi26a">Preference Stability</a></td><td><a href="https://proceedings.mlr.press/v306/abbadi26a.html">ICML 2026</a></td><td>刻画偏好图何时足以预测正则学习的稳定集，并给出只看序关系会失效的反例。</td></tr><tr><td>2026-07</td><td><a href="awesome.html#arxiv-2607.22109">PL-MARL</a></td><td><a href="https://arxiv.org/abs/2607.22109">arXiv</a></td><td>对长通信静默期预测邻居轨迹，以计算换广播频率，并单独核对覆盖质量与推理代价。</td></tr><tr><td>2026-08</td><td><a href="awesome.html#arxiv-2608.14390">SubMAPL</a></td><td><a href="https://arxiv.org/abs/2608.14390">arXiv</a></td><td>用与每体恰选一个动作一致的分区多线性扩展，构造边际反馈和KL镜像更新以适应成员进出。</td></tr><tr><td>2026-08</td><td><a href="awesome.html#arxiv-2608.17739">Physics-informed Traffic WM</a></td><td><a href="https://arxiv.org/abs/2608.17739">arXiv</a></td><td>以交通守恒先验重建可解释状态，用集成不确定性惩罚和截断离线想象，分开看预测误差与交通收益。</td></tr><tr><td>2026-09</td><td><a href="awesome.html#arxiv-2609.03667">MT Oryx / Sable</a></td><td><a href="https://arxiv.org/abs/2609.03667">arXiv</a></td><td>实证分离任务多样性、转移条数和模型规模对离线团队域外泛化的作用。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#acl-2026.emnlp-main.2052">CREW</a></td><td><a href="https://aclanthology.org/2026.emnlp-main.2052/">EMNLP 2026</a></td><td>以共享IPPO离散控制器选择检索、传播、撰写和批评，量化架构与学习策略的各自增量。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#acl-2026.emnlp-main.790">Simulator Collapse / Co-Training</a></td><td><a href="https://aclanthology.org/2026.emnlp-main.790/">EMNLP 2026</a></td><td>检验固定模拟器训练的模式利用与伙伴泛化，用多样采样及共同训练对照。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.02554">SCOUT</a></td><td><a href="https://neurips.cc/virtual/2026/poster/153940">NeurIPS 2026</a></td><td>保持行为流模型独立训练，在执行时用分解价值梯度移动动作粒子并择优。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.02847">TOCA</a></td><td><a href="https://arxiv.org/abs/2610.02847">arXiv</a></td><td>区分动作、成员替换和二者交互对团队回报的影响，同时保留回报与归因质量不一致的负例。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.21319">CA-MAMBA</a></td><td><a href="https://arxiv.org/abs/2610.21319">arXiv</a></td><td>在通信耦合世界模型中学习成本，再用真实episode成本调节想象中的策略更新。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.30443">SpecMAGIC</a></td><td><a href="https://arxiv.org/abs/2610.30443">arXiv</a></td><td>用规格分解与测试时集中规划组合已学reach-avoid技能，测未见逻辑任务和团队规模。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.34799">Joint-history Critics</a></td><td><a href="https://arxiv.org/abs/2610.34799">arXiv</a></td><td>比较Critic能否看不可控队友历史，明确联合信息降低优势方差所需的协方差条件。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.35736">MIRL-S / MIRL-D</a></td><td><a href="https://arxiv.org/abs/2610.35736">arXiv</a></td><td>保留目标维度的反事实信用，再学习各成员如何加权这些信用以服务固定团队偏好。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.37592">TANDEM</a></td><td><a href="https://arxiv.org/abs/2610.37592">arXiv</a></td><td>同一critic分别读全局与遮蔽局部状态，按优势符号冲突门控训练信号。</td></tr><tr><td>2026-10</td><td><a href="awesome.html#arxiv-2610.39576">MPIL World Model</a></td><td><a href="https://arxiv.org/abs/2610.39576">arXiv</a></td><td>从局部历史学习潜状态，以固定验证分布上的NLL变化监测世界模型，再在后验模型中训练策略。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.03301">Shapley / Banzhaf Machine</a></td><td><a href="https://neurips.cc/virtual/2026/poster/148243">NeurIPS 2026</a></td><td>把可控子团队协作与不可控队友适配拆开，比较公理启发的价值塑形和时间差分设计。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.04072">Networked Average-Reward AC</a></td><td><a href="https://neurips.cc/virtual/2026/poster/149372">NeurIPS 2026</a></td><td>区分梯度驻点、单边稳定与全局最优，分析邻域截断、表示容量和熵强度的共同限制。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.04774">GWPO</a></td><td><a href="https://arxiv.org/abs/2611.04774">arXiv</a></td><td>把跨时间的次模轨迹收益转为有限记忆的边际奖励规划，量化记忆带来的近似与计算代价。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.07066">EFXPLORER</a></td><td><a href="https://neurips.cc/virtual/2026/poster/153701">NeurIPS 2026</a></td><td>以任务不退化参照约束探索预算，比较逐步瓶颈更新与固定混合内外奖励。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.08615">s³</a></td><td><a href="https://arxiv.org/abs/2611.08615">arXiv</a></td><td>以团队为GRPO比较单位，训练异步语言智能体主动共享信息和分配搜索。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.09644">SALT</a></td><td><a href="https://neurips.cc/virtual/2026/poster/149847">NeurIPS 2026</a></td><td>将同质群体的目标分配与单体目标条件控制分开，以最优传输连接两者。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.22067">LEICA</a></td><td><a href="https://neurips.cc/virtual/2026/poster/149019">NeurIPS 2026</a></td><td>区分本步动作响应状态与延迟环境响应，用模型敏感度引导跨外生机制的合作。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2611.27368">DisQ</a></td><td><a href="https://arxiv.org/abs/2611.27368">arXiv</a></td><td>用初始状态下各成员最大Q值分歧，筛选更可能暴露低回报的测试用例。</td></tr><tr><td>2026-11</td><td><a href="awesome.html#arxiv-2612.00538">Contract Shielding</a></td><td><a href="https://arxiv.org/abs/2612.00538">arXiv</a></td><td>对通信和物理动作同时合成局部shield，以可验证承诺减少保守屏蔽造成的回报损失。</td></tr><tr><td>2026-12</td><td><a href="awesome.html#arxiv-2612.03884">LION</a></td><td><a href="https://arxiv.org/abs/2612.03884">arXiv</a></td><td>只用受控子团队轨迹学习世界模型，把不可控队友边缘化进动力学，在想象中训练协作策略。</td></tr></tbody></table></div><h2 id="_1">可学习课程与视频协作</h2>
+<table>
+<thead>
+<tr>
+<th>首次预印本</th>
+<th>正式出处</th>
+<th>研究方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-08-07</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2508.05004">R-Zero</a> — 交替强化挑战器和解题器，以求解一致性塑造问题课程，连接多策略共演化与伪标签质量。</td>
+</tr>
+<tr>
+<td>2025-11-24</td>
+<td>CVPR 2026</td>
+<td><a href="https://arxiv.org/abs/2511.19524">VideoChat-M1</a> — 通过共享记忆交换工具计划和视频线索，用多策略GRPO及随机通信图训练可修改的协作取证过程。</td>
+</tr>
+</tbody>
+</table><h2 id="专业化角色与反馈">专业化、角色与反馈</h2>
+<table>
+<thead>
+<tr>
+<th>年月</th>
+<th>正式出处</th>
+<th>研究方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-10</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2510.08529">CoMAS</a> — 将求解、批评和评分作为可轮换的交互角色，以互补奖励分别强化各主体策略。</td>
+</tr>
+<tr>
+<td>2026-04</td>
+<td>ICLR 2026</td>
+<td><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/e045c55a71fb4fc04d9a20579415247d-Abstract-Conference.html">MARTI</a> — 把集中交互、按主体奖励分配和分布式策略更新连接成可配置的多模型强化训练框架。</td>
+</tr>
+<tr>
+<td>2025-06</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2506.09434">HetGPS / Reward Curvature</a> — 用任务内和任务间奖励聚合的曲率解释异质分工的收益，并搜索能放大该收益的环境参数。</td>
+</tr>
+<tr>
+<td>2025-05</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2506.00555">MMedAgent-RL</a> — 分别强化分诊与最终决策策略，以专家答案的可靠性构造课程并调节决策策略熵。</td>
+</tr>
+<tr>
+<td>2025-09</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2509.25541">Vision-Zero</a> — 在看图平民与空白图间谍的信息不对称游戏中交替训练线索生成和身份识别策略。</td>
+</tr>
+</tbody>
+</table><h2 id="伙伴课程计划与偏好参照">伙伴课程、计划与偏好参照</h2>
+<table>
+<thead>
+<tr>
+<th>首次公开</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-09</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2509.13095">SeqWM</a> — 将各主体的局部世界模型与MPPI规划按顺序连接，通过预测轨迹传递行动意图。</td>
+</tr>
+<tr>
+<td>2025-04</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2504.15457">GOAT</a> — 在冻结的合作伙伴VAE中训练潜变量对抗器，以伙伴自博弈与交叉配合的回报差构造在线课程。</td>
+</tr>
+<tr>
+<td>2024-10</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2410.23223">COMAL</a> — 以移动KL参照的正则零和子博弈组织偏好自博弈，连接稳定更新与原始偏好博弈的最后迭代。</td>
+</tr>
+</tbody>
+</table><h2 id="分解奖励对手塑造与联合技能">分解奖励、对手塑造与联合技能</h2>
+<table>
+<thead>
+<tr>
+<th>首次公开</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-12</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2512.24827">IARO</a> — 学习围绕团队Fermat状态的多维相对表示，以图Laplacian特征向量发现共同执行的协作选项。</td>
+</tr>
+<tr>
+<td>2025-10</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2510.06913">DecompGAIL</a> — 把交通判别奖励拆为车辆—地图与车辆—邻车两部分，以距离加权社会奖励训练共享策略。</td>
+</tr>
+<tr>
+<td>2025-10</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2510.08255">ShapeLLM</a> — 用结构化行动统计跨越对手多次PPO更新，让语言策略学习影响后续交互轨迹。</td>
+</tr>
+</tbody>
+</table><h2 id="伙伴代理决策模型与协作反馈">伙伴代理、决策模型与协作反馈</h2>
+<table>
+<thead>
+<tr>
+<th>首次公开</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12</td>
+<td>NeurIPS 2026</td>
+<td><a href="https://arxiv.org/abs/2612.08646">AHT-HD</a> — 从无惯例标签的人类示范学习潜在伙伴，结合自博弈与交叉配合搜索，审计代理伙伴族的行为覆盖。</td>
+</tr>
+<tr>
+<td>2026-04</td>
+<td>ICML 2026</td>
+<td><a href="https://arxiv.org/abs/2604.23557">DLM</a> — 将多智能体离线轨迹转成观测—动作对话，以SFT和基于离线回报、可执行性的GRPO训练统一决策模型。</td>
+</tr>
+<tr>
+<td>2026-03</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2603.07972">HILA</a> — 共享元策略在采纳同行、重新生成与外部求助间选择，结合组相对策略更新和专家轨迹监督。</td>
+</tr>
+<tr>
+<td>2025-10</td>
+<td>ICLR 2026</td>
+<td><a href="https://arxiv.org/abs/2510.08240">WaltzRL</a> — 联合训练对话与反馈智能体，用修订前后的回答奖励差指导反馈，并学习何时启动回答修订。</td>
+</tr>
+</tbody>
+</table><h2 id="结构化依赖与决策时钟">结构化依赖与决策时钟</h2>
+<table>
+<thead>
+<tr>
+<th>条目日期</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12</td>
+<td>NeurIPS 2026</td>
+<td><a href="https://arxiv.org/abs/2612.04948">QUEST</a> — 以共享后验和伙伴承诺路线构成claim map，训练异步图Q策略评估每段搜索路线之后的团队状态。</td>
+</tr>
+<tr>
+<td>2026-04</td>
+<td>ICLR 2026</td>
+<td><a href="https://openreview.net/forum?id=Tke3BVwUz6">Subteam BN</a> — 用子团队内的贝叶斯网络策略保留动作相关性，再以距离与边预算动态组织协作范围。</td>
+</tr>
+<tr>
+<td>2026-04</td>
+<td>ICLR 2026</td>
+<td><a href="https://openreview.net/forum?id=mpAMH1OyMO">MARL2Grid-TR</a> — 在输电网拓扑重构与再调度任务中联合配置控制分区、可观测性、专家空闲启发式和系统安全成本。</td>
+</tr>
+</tbody>
+</table><h2 id="群组参照与有效动作集合">群组参照与有效动作集合</h2>
+<table>
+<thead>
+<tr>
+<th>条目日期</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-07</td>
+<td>ACL 2026</td>
+<td><a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a> — 共享语言模型承担查询改写、文档选择和回答角色，用跨轨迹群组归一化与下游奖励回传联合训练。</td>
+</tr>
+<tr>
+<td>2026-07</td>
+<td>Findings of ACL 2026</td>
+<td><a href="https://aclanthology.org/2026.findings-acl.2157/">CoRAG</a> — 把重排与生成共同接到回答成功奖励，分别更新文档排序代理与语言生成策略。</td>
+</tr>
+<tr>
+<td>2026-07</td>
+<td>Findings of ACL 2026</td>
+<td><a href="https://aclanthology.org/2026.findings-acl.2023/">MotifAgent</a> — 把分子片段表示为共享策略主体，用集合式行为克隆、拓扑反馈与MAPPO学习可行连接。</td>
+</tr>
+<tr>
+<td>2026-07</td>
+<td>Findings of ACL 2026</td>
+<td><a href="https://aclanthology.org/2026.findings-acl.1920/">GT-PMARL</a> — 以PU质量先验组织角色—工具候选，并让角色策略结合任务收益与团队负荷进行分配。</td>
+</tr>
+</tbody>
+</table><h2 id="教师路由与角色课程">教师路由与角色课程</h2>
+<table>
+<thead>
+<tr>
+<th>条目日期</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-10</td>
+<td>NeurIPS 2026</td>
+<td><a href="https://arxiv.org/abs/2610.10087">MoSDOT</a> — 用半离散最优传输将源噪声分配给联合行动模式，再蒸馏为局部一步策略，并单独评价执行期共享随机信号。</td>
+</tr>
+<tr>
+<td>2025-10</td>
+<td>EMNLP 2026</td>
+<td><a href="https://aclanthology.org/2026.emnlp-main.1734/">MAE</a> — 共享模型承担出题、解题与裁判角色，按角色归一化奖励并同步更新，用题目质量筛选维护自举课程。</td>
+</tr>
+</tbody>
+</table><h2 id="程序化协作基准">程序化协作基准</h2>
+<table>
+<thead>
+<tr>
+<th>条目日期</th>
+<th>正式出处</th>
+<th>发展重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-06</td>
+<td>NeurIPS 2026</td>
+<td><a href="https://arxiv.org/abs/2606.08340">ALEM</a> — 在程序生成的长时生存世界中调节同步、交接和角色专长要求，分别评价基础任务、协作成就与接口资源。</td>
+</tr>
+</tbody>
+</table><footer>Awesome Multi-Agent Reinforcement Learning · 更新于2026-12-09 · <a href="README.md">README</a> · <a href="data/papers.json">JSON</a> · <a href="data/papers.csv">CSV</a></footer></main></body></html>

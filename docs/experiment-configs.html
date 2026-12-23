@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>实验配置与预算</title><style>body{margin:0;background:#fff;color:#1f2328;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1100px;box-sizing:border-box;margin:32px auto;padding:24px 40px;border:1px solid #d1d9e0;border-radius:6px}h1,h2{border-bottom:1px solid #d1d9e0;padding-bottom:.3em}h2{margin-top:1.5em}a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}th,td{padding:6px 13px;border:1px solid #d1d9e0}tr:nth-child(2n){background:#f6f8fa}code,pre{background:#f6f8fa}pre{padding:16px;overflow:auto}img{max-width:100%}li+li{margin-top:.35em}a[id],h2,h3{scroll-margin-top:24px}@media(max-width:700px){main{margin:0;padding:16px;border:0}}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><h1 id="实验配置与预算">实验配置与预算</h1>
+<p><a href="../README.html">论文目录</a> · <a href="code-map.html">作者实现导航</a></p>
+<p>把论文实验设置、仓库配置模板和启动时的覆盖值对应起来，可以明确每次比较使用的模型、数据、角色更新与计算预算。以下代码链接固定到具体commit，论文设置沿各篇详解中的正文版本。</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#hila参数覆盖与两阶段训练">HILA：参数覆盖与两阶段训练</a></li>
+<li><a href="#mae角色分组与批量定义">MAE：角色分组与批量定义</a></li>
+<li><a href="#mosdot诊断任务与基准预算">MoSDOT：诊断任务与基准预算</a></li>
+<li><a href="#alem环境步主体样本与种子">ALEM：环境步、主体样本与种子</a></li>
+<li><a href="#对照实验的配置记录">对照实验的配置记录</a></li>
+</ul>
+<h2 id="hila参数覆盖与两阶段训练">HILA：参数覆盖与两阶段训练</h2>
+<p><a href="https://arxiv.org/abs/2603.07972">HILA</a>的元策略在EVAL、CREATE、DEFER间选择，内层训练求助决策，外层用专家轨迹做SFT。<a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/src/train.py">统一训练入口</a>将命令行字段传入GRPO/SFT配置；学习率与梯度累积可以沿下面三层追踪。</p>
+<table>
+<thead>
+<tr>
+<th>配置位置</th>
+<th>学习率</th>
+<th>梯度累积</th>
+<th>训练轮数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/src/trainer/grpo_config.py">GRPOConfig类默认</a></td>
+<td>1e-4</td>
+<td>8</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/src/train.py">训练入口的命令行默认</a></td>
+<td>2e-4</td>
+<td>8</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/scripts/run_train_grpo_mode.sh">GRPO启动脚本的显式值</a></td>
+<td>5e-5</td>
+<td>32</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>GRPO入口的完成长度为32；SFT入口默认1024，<a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/scripts/run_train_sft_mode.sh">SFT启动脚本</a>显式使用768。<a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/src/train.py">配置构造</a>中的clip_eps传值行处于注释状态，<a href="https://github.com/USC-Melady/HILA/blob/28e5e54340d277c7bbe04ce46581351b2d1ec282/src/trainer/grpo_config.py">GRPOConfig</a>保留0.2；记录最终配置可以把参数解析、传递与训练使用逐层对应。求助专家、底座版本、离线候选组和适配器来源一起决定实验输入。</p>
+<p>固定底座、候选组、专家质量和最终优化参数，分别改变配置覆盖位置与GRPO/SFT训练日程，再同时记录准确率、DEFER比例、专家调用及token成本，可以研究配置接口与反馈积累怎样影响后续能力。论文的3主体、3轮与LoRA秩16作为实验设置单独保存。</p>
+<h2 id="mae角色分组与批量定义">MAE：角色分组与批量定义</h2>
+<p><a href="https://aclanthology.org/2026.emnlp-main.1734/">MAE</a>由共享模型承担Proposer、Solver和Judge。正式论文中的300步、batch 64与难度估计5次采样，分别对应训练日程、批量口径与课程反馈。当前<a href="https://github.com/ulab-uiuc/Multi-agent-evolve/blob/d71c00bd4cce560e38730fd8be1300253a4be0cc/absolute_zero_reasoner/configs/azr_ppo_trainer_general.yaml">通用YAML模板</a>和<a href="https://github.com/ulab-uiuc/Multi-agent-evolve/blob/d71c00bd4cce560e38730fd8be1300253a4be0cc/scripts/selfplay/mae.sh">MAE启动脚本</a>提供了另外两层可核对设置。</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>通用模板</th>
+<th>MAE启动脚本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>data.train_batch_size</td>
+<td>128</td>
+<td>128</td>
+</tr>
+<tr>
+<td>难度估计n_samples</td>
+<td>3</td>
+<td>5</td>
+</tr>
+<tr>
+<td>trainer.total_training_steps</td>
+<td>1000</td>
+<td>继承模板，可由末尾参数覆盖</td>
+</tr>
+<tr>
+<td>模型入口</td>
+<td>deepseek-llm-7b-chat</td>
+<td>Qwen2.5-3B-Instruct</td>
+</tr>
+<tr>
+<td>include_references</td>
+<td>false</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>actor.ppo_mini_batch_size</td>
+<td>256</td>
+<td>脚本声明64，随后由入口重算</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://github.com/ulab-uiuc/Multi-agent-evolve/blob/d71c00bd4cce560e38730fd8be1300253a4be0cc/absolute_zero_reasoner/main_azr_ppo.py">训练入口</a>按 <code>train_batch_size × problem_types数量 × (train_propose为真时取2，否则取1)</code> 重设actor mini-batch。上述脚本使用1类任务、train_propose=True，因此该赋值处为 <code>128 × 1 × 2 = 256</code>；同时data_len由batch与update_iteration相乘，在当前值下为128。角色样本构成、配置字段和最终优化批量因而需要共同记录。</p>
+<p>以同一初始题目池和生成预算比较参考比例、质量筛选与角色冻结时，保存合并后的配置、入口重算值、实际训练步数和各角色样本数。内部Judge反馈与外部测试裁判分别评价；论文测试中的Nemotron-70B和训练Judge的可见信息沿原评价协议保留。</p>
+<h2 id="mosdot诊断任务与基准预算">MoSDOT：诊断任务与基准预算</h2>
+<p><a href="https://arxiv.org/abs/2610.10087">MoSDOT</a>的<a href="https://github.com/alex6095/mosdot/blob/64df12bb43ee53f4cec8e10ed8aab7fa6bced693/README.html">作者项目目录</a>将Landmark对应到Fig.3、Tables 7–8，将XOR对应到Fig.5。<a href="https://github.com/alex6095/mosdot/blob/64df12bb43ee53f4cec8e10ed8aab7fa6bced693/landmark/README.html">Landmark说明</a>列出4种教师、4个种子和每次40000训练步；teacher、SDOT与预计算入口分别组织目标生成、传输匹配和缓存。</p>
+<table>
+<thead>
+<tr>
+<th>实验对象</th>
+<th>训练或计算预算</th>
+<th>统计与评价对象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Landmark路径诊断</td>
+<td>当前说明每次40000步</td>
+<td>4种方法、4个种子；端点、路径与模式覆盖</td>
+</tr>
+<tr>
+<td>论文SMAC基准</td>
+<td>1000000梯度步</td>
+<td>6个种子，2倍标准差</td>
+</tr>
+<tr>
+<td>论文MPE基准</td>
+<td>500000梯度步</td>
+<td>6个种子，2倍标准差</td>
+</tr>
+<tr>
+<td>论文诊断汇总</td>
+<td>对应诊断设置</td>
+<td>4个种子，1倍标准差</td>
+</tr>
+</tbody>
+</table>
+<p>固定回放、教师与学生容量，分别计入<a href="https://github.com/alex6095/mosdot/blob/64df12bb43ee53f4cec8e10ed8aab7fa6bced693/landmark/methods/mosdot/precompute_sdot.py">SDOT预计算</a>、训练和执行耗时，可以把路由质量与计算资源联系起来。XOR中的共享随机信号作为执行信息记录；围绕信号时延、同步和维数展开配对实验，能定位联合模式保持对公共信息的依赖。</p>
+<h2 id="alem环境步主体样本与种子">ALEM：环境步、主体样本与种子</h2>
+<p><a href="https://arxiv.org/abs/2606.08340">ALEM</a>把基础进展和协作成就分开计分。当前<a href="https://github.com/alem-world/alem-env/blob/33d8a8bbe2f577bb6ad020687c6b2fb9c8e5d0db/baselines/config/mappo_rnn.yaml">MAPPO配置</a>采用symbolic环境、Easy训练条件、动作掩码、独立奖励与0个额外通信通道；<a href="https://github.com/alem-world/alem-env/blob/33d8a8bbe2f577bb6ad020687c6b2fb9c8e5d0db/baselines/mappo_rnn.py">MAPPO源码</a>连接该配置、集中式critic、训练和最终评价。</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>固定版本配置值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TOTAL_TIMESTEPS</td>
+<td>1000000000</td>
+</tr>
+<tr>
+<td>NUM_ENVS / NUM_STEPS</td>
+<td>512 / 64</td>
+</tr>
+<tr>
+<td>NUM_SEEDS / SEED</td>
+<td>1 / 0</td>
+</tr>
+<tr>
+<td>TEST_NUM_EPISODES / TEST_MAX_STEPS</td>
+<td>20 / 10000</td>
+</tr>
+<tr>
+<td>EVAL_DIFFICULTIES</td>
+<td>easy</td>
+</tr>
+</tbody>
+</table>
+<p>该训练入口按 <code>TOTAL_TIMESTEPS // NUM_STEPS // NUM_ENVS</code> 计算更新轮数，以上值对应30517轮。一次rollout包含 <code>512 × 64 = 32768</code> 个环境转移；在3主体实例下，对应 <code>3 × 512 × 64 = 98304</code> 个主体动作样本。环境转移、主体样本和优化更新作为三种预算分别统计。</p>
+<p><a href="https://github.com/alem-world/alem-env/blob/33d8a8bbe2f577bb6ad020687c6b2fb9c8e5d0db/baselines/llm/config/config.yaml">语言主体配置</a>默认3主体、20个评价episode、4个并发worker，提供通信与scratchpad设置。并发worker、环境评价种子和独立训练种子对应不同统计单位。论文开放/闭源模型的20/10个环境种子、PPO/PQN扫参5/3个训练种子和100000000/1000000000环境步预算，沿各实验行分别保留。固定世界、规则披露与动作接口，再改变通信和记忆，有助于将协作收益对应到具体资源。</p>
+<h2 id="对照实验的配置记录">对照实验的配置记录</h2>
+<table>
+<thead>
+<tr>
+<th>记录项</th>
+<th>对应的比较对象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>论文正文版本、源码commit、环境和模型版本</td>
+<td>科学设置与实现版本</td>
+</tr>
+<tr>
+<td>配置类、模板、命令行、启动脚本及运行时重写</td>
+<td>最终使用的超参数</td>
+</tr>
+<tr>
+<td>初始数据、角色样本、回放或环境转移</td>
+<td>学习信息与交互预算</td>
+</tr>
+<tr>
+<td>训练种子、评价世界、伙伴及专家</td>
+<td>重复单位与可用信息</td>
+</tr>
+<tr>
+<td>预处理、训练、推理、通信和专家调用</td>
+<td>完整成本与执行条件</td>
+</tr>
+</tbody>
+</table></main></body></html>

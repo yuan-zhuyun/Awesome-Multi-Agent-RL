@@ -1,0 +1,293 @@
+[
+  {
+    "id": "mhgpo",
+    "title": "End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning",
+    "authors": [
+      "Guanzhong Chen",
+      "Shaoxiong Yang",
+      "Chao Li",
+      "Wei Liu",
+      "Jian Luan",
+      "Zenglin Xu"
+    ],
+    "paper_url": "https://aclanthology.org/2026.acl-long.1399/",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "83f4fc53ea36402205825c99880be73bc8d3b6da872d37df8e9ba2009b728840",
+    "width": 1824,
+    "height": 464,
+    "transformations": "Surrounding page text and original caption cropped; complete original figure rendered at 4x, with all panels, colors, labels and legends retained. No recoloring or generative editing."
+  },
+  {
+    "id": "mhgpo",
+    "title": "End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning",
+    "authors": [
+      "Guanzhong Chen",
+      "Shaoxiong Yang",
+      "Chao Li",
+      "Wei Liu",
+      "Jian Luan",
+      "Zenglin Xu"
+    ],
+    "paper_url": "https://aclanthology.org/2026.acl-long.1399/",
+    "figure": 4,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "789399e69e6a01c77e2076eeb1cad4e3fc72cb247bad96b16c9dc1375de558f8",
+    "width": 884,
+    "height": 388,
+    "transformations": "Surrounding page text and original caption cropped; complete original figure rendered at 4x, with all panels, colors, labels and legends retained. No recoloring or generative editing."
+  },
+  {
+    "id": "mhgpo",
+    "title": "End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning",
+    "authors": [
+      "Guanzhong Chen",
+      "Shaoxiong Yang",
+      "Chao Li",
+      "Wei Liu",
+      "Jian Luan",
+      "Zenglin Xu"
+    ],
+    "paper_url": "https://aclanthology.org/2026.acl-long.1399/",
+    "figure": 6,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a56ba187cf39dfb2af61b309d0d26df088e2dd21eb64527d1006d59906736bb7",
+    "width": 884,
+    "height": 328,
+    "transformations": "Surrounding page text and original caption cropped; complete original figure rendered at 4x, with all panels, colors, labels and legends retained. No recoloring or generative editing."
+  },
+  {
+    "id": "motifagent",
+    "title": "MotifAgent: Learning Molecular Assembly through Multi-Agent Collaboration for Chemical Language Understanding",
+    "authors": [
+      "Jinjia Feng",
+      "Wenda Wang",
+      "Zhewei Wei"
+    ],
+    "paper_url": "https://aclanthology.org/2026.findings-acl.2023/",
+    "figure": 1,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7204a3435057f338b1aa1a37a0a57f9dff0c50a3f214587f3d228134effecbd2",
+    "width": 1824,
+    "height": 888,
+    "transformations": "Surrounding page text and original caption cropped; complete original figure rendered at 4x, with all panels, colors, labels and legends retained. No recoloring or generative editing."
+  },
+  {
+    "id": "qmix",
+    "title": "QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Tabish Rashid",
+      "Mikayel Samvelyan",
+      "Christian Schroeder de Witt",
+      "Gregory Farquhar",
+      "Jakob Foerster",
+      "Shimon Whiteson"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v80/rashid18a.html",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "aff195d6b3ce3693b1b3b623f3f19f1bf857c09c1c0ab9877d1987943fc22f1c",
+    "width": 1960,
+    "height": 800,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "corag-cooperative",
+    "title": "Rethinking Retrieval-Augmented Generation as a Cooperative Decision-Making Problem",
+    "authors": [
+      "Lichang Song",
+      "Ting Long",
+      "Yi Chang"
+    ],
+    "paper_url": "https://aclanthology.org/2026.findings-acl.2157/",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "1bc61289f275221297c9a135f5c6aa65f0d4c0507b4f721d21eaae3e1c62e5c9",
+    "width": 888,
+    "height": 536,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "omsd",
+    "title": "Offline Multi-Agent Reinforcement Learning via Sequential Score Decomposition",
+    "authors": [
+      "Dan Qiao",
+      "Wenhao Li",
+      "Shanchao Yang",
+      "Hongyuan Zha",
+      "Baoxiang Wang"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/qiao26d.html",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "28404e950ea4ba81a9a91e451501b36541bc2ac03866fd61ff4215db34fbd9be",
+    "width": 1960,
+    "height": 472,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "decor",
+    "title": "DECOR: Learning to Decompose and Collaborate in Deep Search via Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Ruiqing Chen",
+      "Zekun Zhang",
+      "Gong-Duo Zhang",
+      "Lihong Gu",
+      "Lin Zhou"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/chen26gp.html",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "972f823b725f24d0b3f1d6f7fc4f72e57b111c7a50f9b27dd57956040a49656c",
+    "width": 1960,
+    "height": 1364,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "gt-pmarl",
+    "title": "From Individual Excellence to Collective Sustainability: Seeking Strategic Equilibrium in Proactive Multi-Agent Teams",
+    "authors": [
+      "Tong Zhang",
+      "Yang Wu",
+      "Yufei Shi",
+      "Rujing Yao",
+      "Zhuoren Jiang",
+      "Xiaozhong Liu"
+    ],
+    "paper_url": "https://aclanthology.org/2026.findings-acl.1920/",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7d5fe0716002e2ad1824b7f95ea4b01ad61fb70d91af07249c11e0eb1ad64ef7",
+    "width": 1824,
+    "height": 1040,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "lmac",
+    "title": "LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Sangjun Bae",
+      "Yisak Park",
+      "Sanghyeon Lee",
+      "Seungyul Han"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/bae26c.html",
+    "figure": 3,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "134febd08ab217ad6f812ce3f299de2995f4aba9597b65df5c7913bf22f90742",
+    "width": 1960,
+    "height": 612,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "lmac",
+    "title": "LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Sangjun Bae",
+      "Yisak Park",
+      "Sanghyeon Lee",
+      "Seungyul Han"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/bae26c.html",
+    "figure": 5,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "dc85bba6b76f6ca2cba8237b707c6f52910f8a2229521639ea232571bda40c50",
+    "width": 956,
+    "height": 428,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "mae-evolve",
+    "title": "Multi-Agent Evolve: LLM Self-Improve through Co-evolution",
+    "authors": [
+      "Yixing Chen",
+      "Yiding Wang",
+      "Siqi Zhu",
+      "Weixian Xu",
+      "Haofei Yu",
+      "Tao Feng",
+      "Muhan Zhang",
+      "Mostofa Patwary",
+      "Jiaxuan You"
+    ],
+    "paper_url": "https://aclanthology.org/2026.emnlp-main.1734/",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "de9b35fc4c810548b004615e48a0c969296f484ba866499c2b19f806577d68c4",
+    "width": 1824,
+    "height": 600,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "meal",
+    "title": "MEAL: A Benchmark for Continual Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Tristan Tomilin",
+      "Luka van den Boogaard",
+      "Samuel Garcin",
+      "Constantin Ruhdorfer",
+      "Bram Grooten",
+      "Fabrice Kusters",
+      "Yali Du",
+      "Andreas Bulling",
+      "Mykola Pechenizkiy",
+      "Meng Fang"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/tomilin26a.html",
+    "figure": 4,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "c55b863c92e19963e670c862a0a9422e7aca822e52f9ffb10a87aebb29805831",
+    "width": 956,
+    "height": 600,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "corag-cooperative",
+    "title": "Rethinking Retrieval-Augmented Generation as a Cooperative Decision-Making Problem",
+    "authors": [
+      "Lichang Song",
+      "Ting Long",
+      "Yi Chang"
+    ],
+    "paper_url": "https://aclanthology.org/2026.findings-acl.2157/",
+    "figure": 3,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "03e7336da18eb32699cb9e97dc64aec808ac41badd04b655d5bc234b2c2b4712",
+    "width": 900,
+    "height": 376,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  },
+  {
+    "id": "omsd",
+    "title": "Offline Multi-Agent Reinforcement Learning via Sequential Score Decomposition",
+    "authors": [
+      "Dan Qiao",
+      "Wenhao Li",
+      "Shanchao Yang",
+      "Hongyuan Zha",
+      "Baoxiang Wang"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v306/qiao26d.html",
+    "figure": 3,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7653f0b93362dd64ef28e9e8958b0921af9ba61977af5423058f51b730c69b42",
+    "width": 952,
+    "height": 336,
+    "transformations": "Only surrounding prose/publisher caption omitted; complete original panels, labels, legends, axes and scientific colours retained. No recolouring or generative editing."
+  }
+]
